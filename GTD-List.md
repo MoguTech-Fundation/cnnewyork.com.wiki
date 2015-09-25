@@ -8,3 +8,4 @@ Now
 
 Laster
 - dev database config
+- QQ Connection
